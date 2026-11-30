@@ -183,3 +183,18 @@ Aannames: NEO-salaris geschat (niet openbaar), IKB 10,66% met vakantiegeld apart
 | Waterschap 13 max, 36 u | 5.707 | ~1.408 | ~7.115 |
 
 Conclusie: bij 32 uur levert zzp vanaf ca. € 100–105/uur evenveel op als NEO PM fulltime (€ 8.500–9.500); bij € 115–135 duidelijk meer. Risico's zzp: leegloop tussen opdrachten (1 maand ≈ –8%), geen loondoorbetaling bij ziekte/WW, Wet DBA (vaker via detacheerder), zelfstandigenaftrek daalt verder.
+
+## Vergelijkbare publieke warmtebedrijven: functies en tarieven (30-11-2026)
+
+| Initiatief | Stand | Functie (datum) | Tarief / salaris | Eisen / opmerking |
+|---|---|---|---|---|
+| Amsterdam (gemeente + NDW + Alliander Warmte), >400.000 aansluitingen | Oprichting beoogd eind 2026 | Kwartiermaker publiek warmtebedrijf (Freep, mei–dec 2026) | max € 151/uur, 36 u | Ervaring met oprichten bedrijf, ondernemings-/financieringsplan; onafhankelijk (draaideurtoets) |
+| Zwolle (Warmtebedrijf Zwolle Holding bv) | Opgericht 2024, inrichting | Kwartiermaker (Flextender 24309, okt 2025) | max € 170/uur, schaal 12/13, 16–24 u | 5 jr warmtenetten + 5 jr overheid; geen zzp (detachering) |
+| De Fryske Marren | Opbouw | Projectleider warmtebedrijf (De Publieke Partner, apr 2026) | € 80–125/uur | – |
+| Westerkwartier (Warmtebedrijf Westerkwartier bv) | Opgericht 4-6-2026, gemeente enig aandeelhouder | – | – | Warmtenetten nog te besluiten |
+| Heemskerk | – | Projectleider warmtenet (vast, sluiting 12-11-2026) | schaal 11, € 4.520–6.422 | – |
+| Zoetermeer | Warmteprogramma / Entree | Projectleider uitvoeringsplan warmte (vast, verlopen) | schaal 11, tot € 6.422, deeltijd | 3–8 jr ervaring |
+| Leidse regio (WLR, 6 gemeenten + NDW + Alliander Warmte) | Kwartiermakersfase; besluit oprichting Q2 2027 | – | – | – |
+| Bestaand: WarmteStad Groningen, SVP Purmerend | Draaiend | Manager projecten e.d. | – | Referentie |
+
+Patroon: kwartiermakers van publieke warmtebedrijven max € 150–170/uur (interim, vaak via detachering); projectleiders warmte(bedrijf) € 80–125/uur; vaste projectleider warmte bij gemeenten meestal schaal 11 (tot ca. € 6.400), senior/kwartiermaker schaal 12–13.
