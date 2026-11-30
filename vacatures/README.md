@@ -38,6 +38,10 @@ Voorkeur: veel vrijheid, aan opdrachtgeverszijde, grote eigen verantwoordelijkhe
 
 **NEO NL (nieuwbouw kerncentrales, Den Haag; zelfstandige organisatie, EZK enige aandeelhouder):** `python3 vacatures/tools/neonl.py` (★ = projectmanager). Salarissen staan niet in de vacatures; referentie Business Controller tot € 6.400 (40 u) + 10,66% IKB, 25 vakantiedagen.
 
+**Tarievenlog:** `vacatures/data/tarieven.csv` – max. uurtarieven van relevante opdrachten (warmte, keringen/water, civiel, gebiedsontwikkeling, energie, NEO NL) met datum, uren, vorm, status en bron. Alleen opdrachten met bekende datum (2025–). Wekelijks aangevuld.
+
+**Warmte-aandeelhouders volgen:** `firan.py` kijkt ook naar warmtefuncties bij Alliander (Alliander Warmte) en naar vacatures bij EBN / Nationale Deelneming Warmte (www.ebn.nl).
+
 **Wensen zzp/interim (21-11-2026):** tarief vanaf € 100 per uur, 24–32 uur per week, korte reistijd vanuit Leiden; Katwijk extra interessant. `zzp.py` zet dit in de kolom `voorkeur` (tarief/uren/reistijd ✓, ✗ of ?; Rotterdam, Westland, Amsterdam e.d. = reistijd ±).
 
 **Niet volgen:** Eneco; WarmteStad (Groningen, alleen als referentie) (op verzoek van de gebruiker).
