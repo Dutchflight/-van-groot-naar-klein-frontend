@@ -26,7 +26,7 @@ VELDEN = ["sleutel", "opdracht", "opdrachtgever", "plaats", "uren", "tarief", "c
 
 # voorkeur gebruiker: tarief >= € 100, 24-32 uur per week, korte reistijd vanuit Leiden (Katwijk extra interessant)
 DICHTBIJ = re.compile(r"leiden|katwijk|oegstgeest|leiderdorp|voorschoten|zoeterwoude|noordwijk|teylingen|voorhout|sassenheim|warmond|wassenaar|"
-                      r"kaag en braassem|alphen|lisse|hillegom|rijnland|den haag|'s-gravenhage|delft|zoetermeer|rijswijk|"
+                      r"kaag en braassem|alphen aan den rijn|lisse|hillegom|rijnland|den haag|'s-gravenhage|delft|zoetermeer|rijswijk|"
                       r"leidschendam|haarlemmermeer|hoofddorp", re.I)
 
 VERDER = re.compile(r"rotterdam|capelle|schiedam|vlaardingen|gouda|westland|amsterdam|haarlem|amstelveen|dordrecht", re.I)
@@ -59,7 +59,7 @@ NIET = re.compile(r"ondersteun|\bpmo\b|assistent|secretar|co[öo]rdin|officer|\b
 VAKGEBIED = re.compile(r"civiel(?!e?\s*recht)|civieltechn|kunstwerk|infra|openbare ruimte|buitenruimte|wegen|brug|riool|"
                        r"water|dijk|kade|gebiedsontwikkel|deelgebied|ruimtelijk|energie|warmte|netbeheer|netcongestie|natuur|tractie|spoor|metro", re.I)
 # opdrachtgevers die Freep onder Zuid-Holland zet maar buiten de regio liggen
-BUITEN = re.compile(r"vijfheerenlanden|utrecht|lopik|heerlen|arnhem", re.I)
+BUITEN = re.compile(r"vijfheerenlanden|utrecht|lopik|heerlen|arnhem|abg.organisatie|alphen-chaam|baarle|gilze", re.I)
 ORG_VAKGEBIED = re.compile(r"stedin|tennet|alliander|waternet|dunea|evides|oasen|hoogheemraad|waterschap", re.I)
 
 
