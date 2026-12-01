@@ -34,6 +34,8 @@ Voorkeur: veel vrijheid, aan opdrachtgeverszijde, grote eigen verantwoordelijkhe
 
 **Waterschappen – extra focus (26-11-2026):** Delfland (ca. 30 min vanuit Leiden) actief volgen; schaal 12/13 met projectleiding óf dijkversterking/regionale keringen (ook omgevings-/technisch manager; geen afdelingsmanagers/teamleiders/adviseurs). Inhuur Delfland: mipublic.nl/opdrachtgevers/hoogheemraadschap-van-delfland. Inhuur Rijnland loopt (deels) via het raamcontract met Van Dijk Employment Services: `python3 vacatures/tools/vandijk.py` (keringen/dijkversterking/Rijnland/Delfland). Tarieven staan daar niet bij; werkzoeken.nl blokkeert automatische toegang.
 
+**Dunea (drinkwater Den Haag/Leiden/Zoetermeer, cao Waterbedrijven):** `python3 vacatures/tools/dunea.py` (www.werkbijdunea.nl; schaal, salaris en sluitingsdatum per vacature; ★ = projectleiding/manager in schaal 11–13). FAB 16,51% incl. vakantiegeld en eindejaarsuitkering.
+
 **Gemeente Zoetermeer:** geen eigen vacaturesite; vacatures via magnet.me. Controle: `python3 vacatures/tools/zoetermeer.py` (projectleiding; ★ = schaal 11–13 of ≥ € 6.000). Zoetermeer werkt aan programma Entree en een warmteprogramma.
 
 **NEO NL (nieuwbouw kerncentrales, Den Haag; zelfstandige organisatie, EZK enige aandeelhouder):** `python3 vacatures/tools/neonl.py` (★ = projectmanager). Salarissen staan niet in de vacatures; referentie Business Controller tot € 6.400 (40 u) + 10,66% IKB, 25 vakantiedagen.
