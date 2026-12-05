@@ -36,6 +36,10 @@ Voorkeur: veel vrijheid, aan opdrachtgeverszijde, grote eigen verantwoordelijkhe
 
 **Dunea (drinkwater Den Haag/Leiden/Zoetermeer, cao Waterbedrijven):** `python3 vacatures/tools/dunea.py` (www.werkbijdunea.nl; schaal, salaris en sluitingsdatum per vacature; ★ = projectleiding/manager in schaal 11–13). FAB 16,51% incl. vakantiegeld en eindejaarsuitkering.
 
+**Gemeente Den Haag / Ingenieursbureau Den Haag (IbDH):** `python3 vacatures/tools/denhaag.py` (werkenvoor.denhaag.nl).
+
+**Haarlemmermeer en Katwijk (via Binnenlands Bestuur):** `python3 vacatures/tools/binnenlandsbestuur.py` (schaal, salaris, sluitdatum; ★ = projectleiding/opdrachtgever).
+
 **Gemeente Zoetermeer:** geen eigen vacaturesite; vacatures via magnet.me. Controle: `python3 vacatures/tools/zoetermeer.py` (projectleiding; ★ = schaal 11–13 of ≥ € 6.000). Zoetermeer werkt aan programma Entree en een warmteprogramma.
 
 **NEO NL (nieuwbouw kerncentrales, Den Haag; zelfstandige organisatie, EZK enige aandeelhouder):** `python3 vacatures/tools/neonl.py` (★ = projectmanager). Salarissen staan niet in de vacatures; referentie Business Controller tot € 6.400 (40 u) + 10,66% IKB, 25 vakantiedagen.
