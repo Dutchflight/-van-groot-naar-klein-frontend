@@ -198,3 +198,14 @@ Conclusie: bij 32 uur levert zzp vanaf ca. € 100–105/uur evenveel op als NEO
 | Bestaand: WarmteStad Groningen, SVP Purmerend | Draaiend | Manager projecten e.d. | – | Referentie |
 
 Patroon: kwartiermakers van publieke warmtebedrijven max € 150–170/uur (interim, vaak via detachering); projectleiders warmte(bedrijf) € 80–125/uur; vaste projectleider warmte bij gemeenten meestal schaal 11 (tot ca. € 6.400), senior/kwartiermaker schaal 12–13.
+
+## Detachering via MiPublic (MiPlance) – netto-indicatie uit hun rekentool (07-12-2026, cao Waterschappen, schaal 12)
+
+Tarief is all-in incl. 14% MiPublic-marge; je bent per opdracht in loondienst (NBBU-cao, pensioen StiPP). Netto = vast basissalaris + variabel salaris (49,5% bijzonder tarief) + € 82 onkostenvergoeding. Reserveringen (vakantiegeld/IKB, verlof, feestdagen, buffers zoals transitievergoeding) komen bovenop maar zitten niet in het maandnetto.
+
+- € 130 × 36 u: bruto € 12.050/mnd, **netto € 7.120/mnd**, reserveringen € 2.570/mnd
+- € 130 × 32 u: bruto € 10.509/mnd, **netto € 5.996/mnd**, reserveringen € 2.268/mnd
+- € 125 × 36 u: bruto € 11.430/mnd, **netto € 6.807/mnd**, reserveringen € 2.520/mnd
+- € 125 × 32 u: bruto € 9.958/mnd, **netto € 5.753/mnd**, reserveringen € 2.224/mnd
+
+Ter vergelijking vast Waternet schaal 12 max (36 u): netto ca. € 5.245/mnd + ABP-pensioen (werkgever ca. € 1.215/mnd).
