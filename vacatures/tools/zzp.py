@@ -225,6 +225,7 @@ if __name__ == "__main__":
 
         oud["domein"] = "ja"
     rows = samenvoegen(rows)
+    rows = {k: r for k, r in rows.items() if not BUITEN.search(r["opdrachtgever"] + " " + r["plaats"])}
     for r in rows.values():
         r["voorkeur"] = voorkeur(r)
     with open(CSV, "w", newline="") as fh:
