@@ -26,6 +26,15 @@ Voorkeur: veel vrijheid, aan opdrachtgeverszijde, grote eigen verantwoordelijkhe
 
 **Firan (warmtenetten, Alliander):** vacatures via werkenbij.alliander.com (werkgever = Firan) en melding op www.firan.nl/werken-bij. Controle: `python3 vacatures/tools/firan.py`. Op 18-11-2026: geen openstaande vacatures.
 
+## Doelprofiel (07-12-2026): Projectmanager Realisatie warmtenetten bij een publiek warmtebedrijf
+
+Voorbeeld: [Eindhoven Energie – Projectmanager Realisatie](https://eindhovenenergie.nl/vacatures/projectmanager-realisatie/) (buiten de regio; alleen referentie). Zo'n functie verwacht de gebruiker in de toekomst in de regio Leiden (Warmte Leidse Regio, oprichting Q2 2027; aandeelhouders o.a. NDW en Alliander Warmte/Firan).
+
+- Inhoud: vanaf definitief ontwerp en investeringsbesluit de realisatie van warmtenetten in wijken regisseren; aannemers en leveranciers aansturen (UAV/UAV-gc, meer- en minderwerk), planning/budget/kwaliteit/veiligheid; testen, inbedrijfstelling en overdracht naar beheer; klein team in opbouw, veel vrijheid.
+- Eisen: hbo/wo techniek (civiel, werktuigbouw, installatie, bouwkunde); ervaring als projectmanager in ondergrondse infra (warmtenet, gas, drinkwater of vergelijkbaar civiel).
+- Voorwaarden: € 70.000 – 90.000 per jaar + 18% persoonlijk budget + 3,7% eindejaarsuitkering, 33 vakantiedagen, ABP, cao NWb, 32–40 uur.
+- Signaal in de wekelijkse check: vacatures/opdrachten die hierop lijken (projectmanager/manager realisatie warmtenet bij een publiek warmtebedrijf of gemeente) krijgen voorrang in het bericht.
+
 **Warmte Leidse Regio (warmteleidseregio.nl):** toekomstig publiek warmtebedrijf van zes gemeenten met NDW (EBN) en Firan; oprichting verwacht in 2027. Nog geen vacaturepagina (18-11-2026). Controle: `python3 vacatures/tools/warmteleidseregio.py` meldt vacature-/werken-bij-links of -teksten en nieuwe nieuwsberichten.
 
 **Flextender (gemeentelijke inhuur):** het opdrachtenoverzicht vraagt een login, dus geen script. Wekelijks één WebSearch (allowed_domains app.flextender.nl) naar warmte/warmtebedrijf/kwartiermaker/projectleider in Zuid-Holland; de losse opdracht-pdf's (`app.flextender.nl/nologin/jobtopdf/<nr>`) zijn openbaar en geven eisen, schaal en max. uurtarief. Referentie: Kwartiermaker Warmtebedrijf Zwolle (24309; schaal 12/13, max. € 170/uur, 16–24 u, HBO+, 5 jr warmtenetten + 5 jr overheid).
