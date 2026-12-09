@@ -45,6 +45,10 @@ Voorbeeld: [Eindhoven Energie – Projectmanager Realisatie](https://eindhovenen
 
 **Dunea (drinkwater Den Haag/Leiden/Zoetermeer, cao Waterbedrijven):** `python3 vacatures/tools/dunea.py` (www.werkbijdunea.nl; schaal, salaris en sluitingsdatum per vacature; ★ = projectleiding/manager in schaal 11–13). FAB 16,51% incl. vakantiegeld en eindejaarsuitkering.
 
+**Waternet (vast én inhuur):** `python3 vacatures/tools/waternet.py` – vaste vacatures van waternet.nl (schaal, sluitdatum) en open inhuuropdrachten via MiPublic (tarief, uren, looptijd, zzp of alleen detachering, reageren t/m). Freep-opdrachten van Waternet komen via `zzp.py`. Reistijd: met vroeg vertrek ca. 30 min (±).
+
+**Firan / Alliander Warmte / NDW:** `firan.py` meldt ook nieuwe nieuwsberichten op firan.nl (lijst in `vacatures/data/firan-nieuws.txt`; ★ bij Leidse regio of warmtebedrijf).
+
 **Gemeente Den Haag / Ingenieursbureau Den Haag (IbDH):** `python3 vacatures/tools/denhaag.py` (werkenvoor.denhaag.nl).
 
 **Haarlemmermeer en Katwijk (via Binnenlands Bestuur):** `python3 vacatures/tools/binnenlandsbestuur.py` (schaal, salaris, sluitdatum; ★ = projectleiding/opdrachtgever).
