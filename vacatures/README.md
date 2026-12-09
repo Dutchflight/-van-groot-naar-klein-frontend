@@ -29,6 +29,10 @@ Voorkeur: veel vrijheid, aan opdrachtgeverszijde, grote eigen verantwoordelijkhe
 ## Favoriet (09-12-2026)
 
 - **Waternet – Projectmanager Rioolgemalen en Complexe Projecten** (vast schaal 12, max € 7.417 + 21% IKB; sluit 13-12-2026; interim alleen detachering via MiPublic max € 130/u) – [waternet.nl](https://www.waternet.nl/werken-bij/vacatures/projectmanager-rioolgemalen-en-complexe-projecten/). Vergelijkbare functies (projectmanager riool/gemalen/complexe projecten bij Waternet of waterschappen) altijd melden; ook als deze vacature opnieuw verschijnt.
+- **Waternet – Senior Projectmanager Drinkwaterinstallaties** (inhuur, max € 130/u, 36 u, 2027, alleen detachering; reageren t/m 13-12-2026) – [mipublic.nl](https://mipublic.nl/vacature/senior-projectmanager-drinkwaterinstallaties)
+- **Waternet – Technisch Manager IPM Drinkwater** (inhuur, max € 125/u, 36 u, 2027, alleen detachering; reageren t/m 13-12-2026) – [mipublic.nl](https://mipublic.nl/vacature/technisch-manager-ipm-drinkwater)
+- **Waternet/AGV – Senior projectleider innovatie aquathermie** (freelance/zzp, max € 135/u, 16–24 u, 2027; gesloten 08-12-2026) – [freep.nl](https://www.freep.nl/opdracht/senior-projectleider-innovatie-aquathermie). Bij heropening of een vergelijkbare aquathermie-/warmteopdracht altijd melden.
+- Soortgelijke Waternet-opdrachten (projectmanager/technisch manager drinkwater, riool, aquathermie) altijd melden, met zzp of alleen detachering.
 
 ## Doelprofiel (07-12-2026): Projectmanager Realisatie warmtenetten bij een publiek warmtebedrijf
 
