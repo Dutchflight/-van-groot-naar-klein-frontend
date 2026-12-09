@@ -71,7 +71,7 @@ Voorbeeld: [Eindhoven Energie – Projectmanager Realisatie](https://eindhovenen
 
 **Wensen zzp/interim (21-11-2026):** tarief vanaf € 100 per uur, 24–32 uur per week, korte reistijd vanuit Leiden; Katwijk extra interessant. `zzp.py` zet dit in de kolom `voorkeur` (tarief/uren/reistijd ✓, ✗ of ?; Rotterdam, Westland, Amsterdam e.d. = reistijd ±).
 
-**Niet volgen:** Eneco; WarmteStad (Groningen, alleen als referentie) (op verzoek van de gebruiker).
+**Niet volgen:** Eneco; Roseboom / Stratt+ Projectleider Warmtenetten Ede (opdrachtnemer, ver weg – 09-12-2026); WarmteStad (Groningen, alleen als referentie) (op verzoek van de gebruiker).
 
 **Vattenfall (stadswarmte):** vacatures in Rotterdam, Amsterdam/Diemen en Zuid-Holland. Controle: `python3 vacatures/tools/vattenfall.py`. Salaris niet vermeld (Hay-functiegroepen, schalen intern); wel 8% vakantiegeld, 4,5% eindejaarsuitkering, tot 3,5% winstdeling, ABP (70% werkgever), 13 ADV-dagen bij 40-urige werkweek.
 
