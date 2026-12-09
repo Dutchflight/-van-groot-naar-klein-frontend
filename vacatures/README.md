@@ -26,6 +26,10 @@ Voorkeur: veel vrijheid, aan opdrachtgeverszijde, grote eigen verantwoordelijkhe
 
 **Firan (warmtenetten, Alliander):** vacatures via werkenbij.alliander.com (werkgever = Firan) en melding op www.firan.nl/werken-bij. Controle: `python3 vacatures/tools/firan.py`. Op 18-11-2026: geen openstaande vacatures.
 
+## Favoriet (09-12-2026)
+
+- **Waternet – Projectmanager Rioolgemalen en Complexe Projecten** (vast schaal 12, max € 7.417 + 21% IKB; sluit 13-12-2026; interim alleen detachering via MiPublic max € 130/u) – [waternet.nl](https://www.waternet.nl/werken-bij/vacatures/projectmanager-rioolgemalen-en-complexe-projecten/). Vergelijkbare functies (projectmanager riool/gemalen/complexe projecten bij Waternet of waterschappen) altijd melden; ook als deze vacature opnieuw verschijnt.
+
 ## Doelprofiel (07-12-2026): Projectmanager Realisatie warmtenetten bij een publiek warmtebedrijf
 
 Voorbeeld: [Eindhoven Energie – Projectmanager Realisatie](https://eindhovenenergie.nl/vacatures/projectmanager-realisatie/) (buiten de regio; alleen referentie). Zo'n functie verwacht de gebruiker in de toekomst in de regio Leiden (Warmte Leidse Regio, oprichting Q2 2027; aandeelhouders o.a. NDW en Alliander Warmte/Firan).
