@@ -26,7 +26,7 @@ VELDEN = ["sleutel", "opdracht", "opdrachtgever", "plaats", "uren", "tarief", "c
 
 # voorkeur gebruiker: tarief >= € 100, 24-32 uur per week, korte reistijd vanuit Leiden (Katwijk extra interessant)
 DICHTBIJ = re.compile(r"leiden|katwijk|oegstgeest|leiderdorp|voorschoten|zoeterwoude|noordwijk|teylingen|voorhout|sassenheim|warmond|wassenaar|"
-                      r"kaag en braassem|alphen aan den rijn|lisse|hillegom|rijnland|den haag|'s-gravenhage|delft|zoetermeer|rijswijk|"
+                      r"kaag en braassem|alphen aan den rijn|midden-delfland|schipluiden|maasland|lisse|hillegom|rijnland|den haag|'s-gravenhage|delft|zoetermeer|rijswijk|"
                       r"leidschendam|haarlemmermeer|hoofddorp", re.I)
 
 VERDER = re.compile(r"rotterdam|capelle|schiedam|vlaardingen|gouda|westland|amsterdam|haarlem|amstelveen|dordrecht", re.I)
