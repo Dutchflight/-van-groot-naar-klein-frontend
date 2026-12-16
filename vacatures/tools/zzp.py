@@ -59,7 +59,7 @@ NIET = re.compile(r"ondersteun|\bpmo\b|assistent|secretar|co[öo]rdin|officer|\b
 VAKGEBIED = re.compile(r"civiel(?!e?\s*recht)|civieltechn|kunstwerk|infra|openbare ruimte|buitenruimte|wegen|brug|riool|"
                        r"water|dijk|kade|gebiedsontwikkel|deelgebied|ruimtelijk|energie|warmte|netbeheer|netcongestie|natuur|tractie|spoor|metro", re.I)
 # opdrachtgevers die Freep onder Zuid-Holland zet maar buiten de regio liggen
-BUITEN = re.compile(r"vijfheerenlanden|utrecht|lopik|heerlen|arnhem|abg.organisatie|alphen-chaam|baarle|gilze", re.I)
+BUITEN = re.compile(r"vijfheerenlanden|utrecht|lopik|heerlen|arnhem|abg.organisatie|alphen-chaam|baarle|gilze|dcmr", re.I)
 ORG_VAKGEBIED = re.compile(r"stedin|tennet|alliander|waternet|dunea|evides|oasen|hoogheemraad|waterschap", re.I)
 
 
