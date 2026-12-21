@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 WATCH = ("12", "13")
 # alleen projectleiding/projectmanagement, geen afdelingsmanagers e.d.
-PROJECT = re.compile(r"project ?leider|project ?manager|programma ?manager|manager .*(realisatie|project)", re.I)
+PROJECT = re.compile(r"project ?leider|project ?manager|programma ?manager|technisch manager|manager .*(realisatie|project)", re.I)
 # dijkversterking / regionale keringen (wens gebruiker 26-11-2026): ook (omgevings-/technisch) managers en leiders
 KERING = re.compile(r"dijk|kering|waterveiligheid|hwbp", re.I)
 GEEN = re.compile(r"afdelingsmanager|teamleider|teammanager|stage", re.I)
@@ -70,14 +70,16 @@ def delfland():
 
 
 def rijnland():
-    base = "https://www.rijnland.nl"
-    links = sorted(set(re.findall(r'href="(/werken-bij-rijnland/alle-vacatures/\d+-[^"#?]+/)"',
-                                  get(base + "/werken-bij-rijnland/alle-vacatures/"))))
+    # Sinds december 2026 staan de vacatures op werkenbijrijnland.nl; de sitemap noemt elke vacature als /<titel>-<id>/
+    base = "https://www.werkenbijrijnland.nl"
+    links = sorted(set(re.findall(r"<loc>(" + re.escape(base) + r"/[a-z0-9-]+-\d{6,}/)</loc>", get(base + "/sitemap.xml"))))
 
     @veilig
-    def one(link):
-        p = get(base + link)
-        return ("Rijnland", titel(p), schaal(text(p)), "", "", base + link)
+    def one(url):
+        p = get(url)
+        s = text(p)
+        sluit = re.search(r"Reageer voor (\d{1,2} [a-z]+)", s)
+        return ("Rijnland", titel(p), schaal(s), "", "voor " + sluit.group(1) if sluit else "", url)
 
     with ThreadPoolExecutor(6) as ex:
         return [r for r in ex.map(one, links) if r]

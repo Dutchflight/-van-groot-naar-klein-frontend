@@ -159,7 +159,11 @@ def van_freelance():
 
 
 def van_dpp(dagen=10):
-    sm = get("https://depubliekepartner.nl/nieuwste-opdrachten-sitemap.xml")
+    try:
+        sm = get("https://depubliekepartner.nl/nieuwste-opdrachten-sitemap.xml")
+    except Exception as e:  # bv. 429 Too Many Requests: overslaan, volgende week opnieuw
+        print("De Publieke Partner overgeslagen:", e, file=sys.stderr)
+        return []
     urls = re.findall(r"<loc>(https://depubliekepartner.nl/nieuwste-opdrachten/[^<]+)</loc>", sm)[-dagen:]
     with ThreadPoolExecutor(4) as ex:
         alle = [r for dag in ex.map(dpp_dag, urls) if dag for r in dag]
