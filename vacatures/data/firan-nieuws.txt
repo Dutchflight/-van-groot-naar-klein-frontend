@@ -6,6 +6,7 @@ https://www.firan.nl/artikel/cable-pooling-ervaringen-en-adviezen/
 https://www.firan.nl/artikel/dit-zijn-de-ervaringen-en-praktische-lessen-van-een-koploper-energiehub/
 https://www.firan.nl/artikel/duurzame-warmte-oplossing-met-datacenter-restwarmte/
 https://www.firan.nl/artikel/energie-vanaf-de-start-hoe-harselaar-zuid-ruimte-maakt-voor-nieuwe-bedrijvigheid/
+https://www.firan.nl/artikel/energiehub-katwijk-netcapaciteit-delen/
 https://www.firan.nl/artikel/energiehub-platform-voor-een-efficient-lokaal-energienetwerk/
 https://www.firan.nl/artikel/energiehubs-voor-duurzame-laadoplossingen/
 https://www.firan.nl/artikel/energiehubs-voor-laadfaciliteiten-elektrisch-vervoer/
@@ -16,6 +17,7 @@ https://www.firan.nl/artikel/firan-wint-koploper-award-met-growh/
 https://www.firan.nl/artikel/lokaal-waterstofnetwerk-deventer-vordert-letter-of-support-voor-aftakking-waterstofnetwerk-deventer/
 https://www.firan.nl/artikel/lokale-en-regionale-waterstofnetwerken-voor-verduurzaming-industrie/
 https://www.firan.nl/artikel/mijlpalen-in-ontwikkeling-van-publieke-warmtenetten/
+https://www.firan.nl/artikel/motus-krijg-meer-grid-control/
 https://www.firan.nl/artikel/nieuw-keuzetool-voor-de-juridische-organisatie-van-een-energiehub/
 https://www.firan.nl/artikel/nieuwe-inzichten-samenwerkingen-en-oplossingen-voor-succesvolle-energiehubs/
 https://www.firan.nl/artikel/nieuwe-stappen-in-de-energietransitie-de-highlights-van-2024-en-voor-2025/
@@ -62,10 +64,12 @@ https://www.firan.nl/nieuws/de-energietransitie-verder-brengen-onze-resultaten-v
 https://www.firan.nl/nieuws/eerste-blauwdruk-online-voor-energiehubs-op-bedrijventerreinen/
 https://www.firan.nl/nieuws/energiehub-creeert-nieuwe-ruimte-voor-duurzame-energie-op-tholen/
 https://www.firan.nl/nieuws/energiehub-op-xl-businesspark-in-almelo-gaat-nieuwe-fase-in/
+https://www.firan.nl/nieuws/energieoptimalisatie-amsterdamse-haven/
 https://www.firan.nl/nieuws/firan-dn-vertaalt-netcapaciteit-naar-groeiruimte-in-port-of-amsterdam/
 https://www.firan.nl/nieuws/firan-helpt-innofase-van-netcongestie-naar-smart-energie-hub/
 https://www.firan.nl/nieuws/firan-nieuwe-naam-voor-alliander-dgo/
 https://www.firan.nl/nieuws/firan-waterstof-sluit-zich-aan-bij-h2amsterdam-om-waterstofinfrastructuur-in-het-noordzeekanaalgebied-te-versterken/
+https://www.firan.nl/nieuws/grid-control-platform-kersten-techniek/
 https://www.firan.nl/nieuws/grid-control-platform-krijgt-vervolg-in-motus/
 https://www.firan.nl/nieuws/h2avennet-op-weg-naar-eerste-grootschalige-regionale-waterstofnetwerk-voor-de-industrie-in-nederland/
 https://www.firan.nl/nieuws/hengelos-warmtenet-wint-innovatie-award/
@@ -78,6 +82,7 @@ https://www.firan.nl/nieuws/ontdek-zonne-energie-van-morgen-op-the-solar-future/
 https://www.firan.nl/nieuws/samenwerken-aan-innovatief-waterstofproject-hy2market/
 https://www.firan.nl/nieuws/samenwerking-in-warmtetransitie-met-nieuwe-wet-wcw/
 https://www.firan.nl/nieuws/scan-voor-mogelijkheden-modulaire-warmtesystemen/
+https://www.firan.nl/nieuws/smart-energy-hub-innofase-duiven/
 https://www.firan.nl/nieuws/startsein-voor-warmtenet-met-riothermie-voor-woningen-in-amsterdamse-buikslotermeer/
 https://www.firan.nl/nieuws/waterstofnetwerk-deventer-eerste-fase-stopt-firan-waterstof-verkent-mogelijkheden-voor-vervolg/
 https://www.firan.nl/nieuws/waterstofnetwerk-voor-havengebied-amsterdam/
