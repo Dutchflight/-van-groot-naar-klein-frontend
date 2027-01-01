@@ -102,7 +102,14 @@ def waternet():
 
 
 def vacatures():
-    return delfland() + rijnland() + waternet()
+    # een onbereikbare site (bv. Delfland offline na datalek Ubeeo, 31-12-2026) mag de rest niet blokkeren
+    alle = []
+    for f in (delfland, rijnland, waternet):
+        try:
+            alle += f()
+        except Exception as e:
+            print(f"{f.__name__} overgeslagen: {e}", file=sys.stderr)
+    return alle
 
 
 if __name__ == "__main__":

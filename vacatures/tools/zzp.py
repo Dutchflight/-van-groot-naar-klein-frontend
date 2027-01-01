@@ -203,7 +203,13 @@ if __name__ == "__main__":
     except FileNotFoundError:
         rows = {}
     nieuw = 0
-    for r in van_freep() + van_mipublic() + van_dpp() + van_freelance():
+    def veilig_bron(f):
+        try:
+            return f()
+        except Exception as e:  # bv. Freep achter Cloudflare-check (01-01-2027): overslaan, niet omzeilen
+            print(f"{f.__name__} overgeslagen: {e}", file=sys.stderr)
+            return []
+    for r in [r for f in (van_freep, van_mipublic, van_dpp, van_freelance) for r in veilig_bron(f)]:
         k = sleutel(r["opdracht"], r["opdrachtgever"])
         oud = rows.get(k)
         if not oud:
