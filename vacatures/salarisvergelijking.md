@@ -46,9 +46,21 @@ vacatureteksten werkenbij.alliander.com en werkenbijhvc.nl (01-11-2026), FNV (ca
 | C08 | € 4.548,05 – 6.331,70 | € 4.093 – 5.699 | – |
 | C09 | € 5.208,56 – 7.267,09 | € 4.688 – 6.540 | Projectleider Large Connections, business controller |
 | C10 | € 6.078,62 – 8.500,89 | € 5.471 – 7.651 | – |
-| boven C10 | F-schalen (functiecontract) | | management |
+| F01 | € 7.091,16 – 10.413,04 | € 6.382 – 9.372 | functiecontract (boven cao) |
+| F02 | € 7.403,79 – 11.720,20 | € 6.663 – 10.548 | functiecontract |
+| F03 | € 8.626,37 – 13.677,59 | € 7.764 – 12.310 | functiecontract |
+| I | € 9.885,55 – 15.696,39 | € 8.897 – 14.127 | individueel contract (top) |
 
 Stedin C09 ≈ Alliander schaal 10 ≈ waterschap schaal 12 ≈ HVC-band € 5.359 – 8.000.
+
+F-schalen (gecontroleerd 01-01-2027, salaristabel Stedin 1-7-2026 en HR Bedrijfsregeling v2.0):
+- C01–C10 vallen onder een cao-contract (cao NWb + bedrijfs-cao).
+- F01–F03 vallen onder een functiecontract, buiten de cao. Dit zijn functieniveaus boven C10. Het is geen aparte managementschaal: het functieniveau (functiewaardering Korn Ferry) bepaalt de schaal, dus ook zware specialisten- of programmafuncties kunnen een F-schaal hebben. Leidinggevende functies zitten vaak wel in een F-schaal.
+- I is een individueel contract voor de top (directie).
+- Persoonlijk Budget bij een functiecontract is 14% (8% vakantiegeld + 6% overig). Er is geen 6% STEP (daarin zit de eindejaarsuitkering) en geen 5,2% ADV. Bij een cao-contract van 40 u is het budget 24%.
+- Indexatie F-schalen: jaarlijks vastgesteld door de RvB, niet via de cao-loonronde.
+- Per jaar incl. budget: C10 ≈ € 90.400 – 126.500 (24%); F01 ≈ € 97.000 – 142.400; F02 ≈ € 101.300 – 160.300; F03 ≈ € 118.000 – 187.100 (14%, 40 u).
+- Het programma FunctieNetwerk (MiPublic, 2027–2028) vernieuwt het generieke functiehuis voor alle functies t/m F03. Boven F03 (de topstructuur: niveau I) wordt alleen gevalideerd.
 Bron: salaristabel Stedin 01-07-2026 / bedrijfs-cao Stedin 2025–2026; bedragen bevestigd in vacatureteksten werkenbij.stedin.net.
 
 ## Cao Waterbedrijven – officiële tabel per 1 juli 2026 (40 u)
